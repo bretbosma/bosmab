@@ -1,8 +1,10 @@
 ---
 title: WEC-Bench
-description: A description and list of resources assoicated with the WEC-Bench facility
+description: A description and list of resources associated with the WEC-Bench facility
 ---
 
 :::{.callout-tip}
-## New!
-WEC-Bench available under the [TEAMER](https://teamer-us.org/) program.
+## Apply Now!
+WEC-Bench testing for your small scale WEC generator available under the [TEAMER](https://teamer-us.org/) program.  Apply to the [Hinsdale](https://teamer-us.org/facility/hinsdale-osu/) facility.
+
+![](WEC-Bench.png)
