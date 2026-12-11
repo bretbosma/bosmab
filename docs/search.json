@@ -208,5 +208,12 @@
     "title": "WEC-Bench",
     "section": "",
     "text": "TipApply Now!\n\n\n\nWEC-Bench testing for your small scale WEC generator available under the TEAMER program. Apply to the Hinsdale facility."
+  },
+  {
+    "objectID": "wecbench/index.html#resources",
+    "href": "wecbench/index.html#resources",
+    "title": "WEC-Bench",
+    "section": "Resources",
+    "text": "Resources\nDrive Motor Side\n\nMotor M6 - Akribis ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75\nIntegrated encoder - ERA-S305 absolute encoder: BissC\n\nTorque and Speed Sensor\n\nHBK 1-T210/200NM\n\nPower Analyzer\n\nHBK Genesis GEN4tB\n\nCurrent Transducers\n\n6 x HBK 1-CTS50ID"
   }
 ]
