@@ -42,12 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d193ac97f6587eb6ca19e0be9c729188.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-41d5465feebea68bd052e788961a51ec.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-d193ac97f6587eb6ca19e0be9c729188.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b85eb9ea673876135103853a05b04a19.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-137e777b6cec0539a4e98a69e1f8e0e3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -67,7 +65,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-dark"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -216,11 +214,9 @@ ul.task-list li input[type="checkbox"] {
         changeGiscusTheme();
       }
     };
-    const authorPrefersDark = false;
+    const authorPrefersDark = true;
     const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
     const darkModeDefault = queryPrefersDark.matches;
-      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
     // Dark / light mode switch
     window.quartoToggleColorScheme = () => {
@@ -357,8 +353,8 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <p><strong>Drive Motor Side</strong></p>
 <ul>
-<li><strong>Motor M6</strong> - Akribis <a href="https://www.akribis-sys.com/product-adr-b-series.html">ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75</a></li>
-<li><strong>Integrated encoder</strong> - <a href="https://agito-akribis.com/wp-content/uploads/2022/03/AXD-ERA-SeriesEN-22.2.1-1.pdf">ERA-S305</a> absolute encoder: BissC</li>
+<li><p><strong>Motor M6</strong> - Akribis <a href="https://www.akribis-sys.com/product-adr-b-series.html">ADR220-B175-S-K-NH-3.0-FB-RA-26BP25- Z75</a></p></li>
+<li><p><strong>Integrated encoder</strong> - <a href="https://agito-akribis.com/wp-content/uploads/2022/03/AXD-ERA-SeriesEN-22.2.1-1.pdf">ERA-S305</a> absolute encoder: BissC</p></li>
 </ul>
 <p><strong>Torque and Speed Sensor</strong></p>
 <ul>
@@ -372,8 +368,26 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>6 x HBK <a href="https://www.hbm.com/8880/current-transducers/?product_type_no=Current%20Transducers">1-CTS50ID</a></li>
 </ul>
+<p><strong>DC Power Supply</strong></p>
+<ul>
+<li>Magna-Power <a href="https://magna-power.com/products/magnadc/slx?sku=SLx10-300-33.3%2F480%2BWC">SLx10-300-33.3/480+ECAT</a></li>
+<li>Blocking diode <a href="https://magna-power.com/products/accessories/bdx">BDx-A1-1000-300/UI</a></li>
+</ul>
+</section>
+<section id="project-wbcodesign" class="level2">
+<h2 class="anchored" data-anchor-id="project-wbcodesign">Project: WBCoDesign</h2>
+<section id="setup-122026" class="level3">
+<h3 class="anchored" data-anchor-id="setup-122026">Setup 12/2026</h3>
+<p><img src="EtherCAT Network.png" class="img-fluid"> <img src="Sensor Network.png" class="img-fluid"></p>
+<p><strong>DUT Generator</strong></p>
+<ul>
+<li><strong>Motor M5</strong> - Akribis <a href="https://www.akribis-sys.com/product-adr-b-series.html">ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75</a></li>
+<li><strong>Integrated encoder</strong> - Renishaw resolute absolute encoder BissC: <a href="https://www.renishaw.com/en/resolute-absolute-optical-encoder-downloads--37856">RA26BBA115B30A</a></li>
+<li><strong>Drive</strong> -A-M-C <a href="https://www.a-m-c.com/product/dpeaniu-040a400/">DPEANIU-040A400</a></li>
+</ul>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
