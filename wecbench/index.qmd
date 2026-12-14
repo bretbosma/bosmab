@@ -14,7 +14,9 @@ WEC-Bench testing for your small scale WEC generator available under the [TEAMER
 
 **Drive Motor Side**
 
-- **Motor M6** - Akribis [ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75](https://www.akribis-sys.com/product-adr-b-series.html)
+- **Motor M6** - Akribis [ADR220-B175-S-K-NH-3.0-FB-RA-26BP25-
+Z75](https://www.akribis-sys.com/product-adr-b-series.html)
+
 - **Integrated encoder** - [ERA-S305](https://agito-akribis.com/wp-content/uploads/2022/03/AXD-ERA-SeriesEN-22.2.1-1.pdf) absolute encoder: BissC
 
 **Torque and Speed Sensor**
@@ -28,3 +30,22 @@ WEC-Bench testing for your small scale WEC generator available under the [TEAMER
 **Current Transducers**
 
 - 6 x HBK [1-CTS50ID](https://www.hbm.com/8880/current-transducers/?product_type_no=Current%20Transducers)
+
+**DC Power Supply**
+
+- Magna-Power [SLx10-300-33.3/480+ECAT](https://magna-power.com/products/magnadc/slx?sku=SLx10-300-33.3%2F480%2BWC)
+- Blocking diode [BDx-A1-1000-300/UI](https://magna-power.com/products/accessories/bdx)
+
+
+## Project: WBCoDesign
+### Setup 12/2026
+
+![](EtherCAT%20Network.png)
+![](Sensor%20Network.png)
+
+**DUT Generator**
+
+- **Motor M5** - Akribis 
+[ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75](https://www.akribis-sys.com/product-adr-b-series.html)
+- **Integrated encoder** - Renishaw resolute absolute encoder BissC: [RA26BBA115B30A](https://www.renishaw.com/en/resolute-absolute-optical-encoder-downloads--37856)
+- **Drive** -A-M-C [DPEANIU-040A400](https://www.a-m-c.com/product/dpeaniu-040a400/)

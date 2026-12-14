@@ -31,9 +31,8 @@ website:
         text: Blog
 
 brand:
-  light: _brand-light.yml
   dark: _brand.yml
-
+  light: _brand-light.yml
 
 format:
   html:
