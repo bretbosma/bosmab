@@ -228,7 +228,7 @@
     "href": "LUPA/index.html",
     "title": "LUPA",
     "section": "",
-    "text": "TipApply Now!\n\n\n\nLUPA device available as generic WEC for your project TEAMER program. Apply to the Hinsdale facility."
+    "text": "TipApply Now!\n\n\n\nLUPA device available as generic WEC for your TEAMER project. Apply to the Hinsdale facility."
   },
   {
     "objectID": "LUPA/index.html#resources",
@@ -236,5 +236,19 @@
     "title": "LUPA",
     "section": "Resources",
     "text": "Resources\n\nPRIMRE Signature Project\nCAD Models\nDevelopment Code\nWEC-Sim Models"
+  },
+  {
+    "objectID": "FOSWEC/index.html",
+    "href": "FOSWEC/index.html",
+    "title": "FOSWEC",
+    "section": "",
+    "text": "TipApply Now!\n\n\n\nFOSWEC device available as generic WEC for your TEAMER project. Apply to the Hinsdale facility."
+  },
+  {
+    "objectID": "FOSWEC/index.html#resources",
+    "href": "FOSWEC/index.html#resources",
+    "title": "FOSWEC",
+    "section": "Resources",
+    "text": "Resources\n\nDevelopment Code"
   }
 ]

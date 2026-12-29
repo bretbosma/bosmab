@@ -5,7 +5,7 @@ description: Laboratory Upgrade Point Absorber
 
 :::{.callout-tip}
 ## Apply Now!
-LUPA device available as generic WEC for your project [TEAMER](https://teamer-us.org/) program.  Apply to the [Hinsdale](https://teamer-us.org/facility/hinsdale-osu/) facility.
+LUPA device available as generic WEC for your [TEAMER](https://teamer-us.org/) project.  Apply to the [Hinsdale](https://teamer-us.org/facility/hinsdale-osu/) facility.
 :::
 
 ## Resources
@@ -19,4 +19,5 @@ LUPA device available as generic WEC for your project [TEAMER](https://teamer-us
 - [WEC-Sim Models](https://github.com/PMEC-OSU/LUPA_WEC-Sim)
 
 ![](Figure_4_LUPA%20CAD.png)
+
 ![](LUPA%20flume.png)

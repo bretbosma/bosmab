@@ -1,0 +1,17 @@
+---
+title: FOSWEC
+description: Floating Oscillating Surge Wave Energy Converter
+---
+
+:::{.callout-tip}
+## Apply Now!
+FOSWEC device available as generic WEC for your [TEAMER](https://teamer-us.org/) project.  Apply to the [Hinsdale](https://teamer-us.org/facility/hinsdale-osu/) facility.
+:::
+
+## Resources
+
+- [Development Code](https://github.com/PMEC-OSU/FOSWEC2)
+
+![](WECAUV5.png)
+
+![](NAVFACOSWECS.png)
