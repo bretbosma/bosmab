@@ -1,111 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://bretbosma.github.io/bosmab/wecbench/index.html</loc>
-    <lastmod>2026-12-14T23:38:13.827Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/pubs.html</loc>
-    <lastmod>2026-12-14T23:38:13.825Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/LUPA7.html</loc>
-    <lastmod>2026-12-14T23:38:13.786Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERScour.html</loc>
-    <lastmod>2026-12-14T23:38:13.802Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC.html</loc>
-    <lastmod>2026-12-14T23:38:13.790Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/UHDryFOSWEC.html</loc>
-    <lastmod>2026-12-14T23:38:13.804Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/WECAUV4.html</loc>
-    <lastmod>2026-12-14T23:38:13.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/UHFOSWEC.html</loc>
-    <lastmod>2026-12-14T23:38:13.805Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/WECAUV5.html</loc>
-    <lastmod>2026-12-14T23:38:13.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/mCDRLUPA8.html</loc>
-    <lastmod>2026-12-14T23:38:13.817Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERAOELUPA9.html</loc>
-    <lastmod>2026-12-14T23:38:13.798Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/WECAUV3.html</loc>
-    <lastmod>2026-12-14T23:38:13.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC2.html</loc>
-    <lastmod>2026-12-14T23:38:13.791Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/HybridMooring.html</loc>
-    <lastmod>2026-12-14T23:38:13.781Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERAOELUPA6.html</loc>
-    <lastmod>2026-12-14T23:38:13.796Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/WEC-Bench_mCDR.html</loc>
-    <lastmod>2026-12-14T23:38:13.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/UHOWCBarrier.html</loc>
-    <lastmod>2026-12-14T23:38:13.807Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/NAVFACOSWECS.html</loc>
-    <lastmod>2026-12-14T23:38:13.788Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/HybridMooring2.html</loc>
-    <lastmod>2026-12-14T23:38:13.783Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/HybridWind4.html</loc>
-    <lastmod>2026-12-14T23:38:13.785Z</lastmod>
-  </url>
-  <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERMTULUPA5.html</loc>
-    <lastmod>2026-12-14T23:38:13.800Z</lastmod>
+    <loc>https://bretbosma.github.io/bosmab/index.html</loc>
+    <lastmod>2026-12-29T22:17:21.911Z</lastmod>
   </url>
   <url>
     <loc>https://bretbosma.github.io/bosmab/posts/WEC-Bench.html</loc>
-    <lastmod>2026-12-14T23:38:13.808Z</lastmod>
+    <lastmod>2026-12-29T22:17:21.943Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/LUPA7.html</loc>
+    <lastmod>2026-12-29T22:17:21.916Z</lastmod>
   </url>
   <url>
     <loc>https://bretbosma.github.io/bosmab/posts/WorkshopLUPA4.html</loc>
-    <lastmod>2026-12-14T23:38:13.816Z</lastmod>
+    <lastmod>2026-12-29T22:17:21.951Z</lastmod>
   </url>
   <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC3.html</loc>
-    <lastmod>2026-12-14T23:38:13.793Z</lastmod>
+    <loc>https://bretbosma.github.io/bosmab/posts/UHFOSWEC.html</loc>
+    <lastmod>2026-12-29T22:17:21.939Z</lastmod>
   </url>
   <url>
-    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC_WESRF2.html</loc>
-    <lastmod>2026-12-14T23:38:13.794Z</lastmod>
+    <loc>https://bretbosma.github.io/bosmab/posts/UHOWCBarrier.html</loc>
+    <lastmod>2026-12-29T22:17:21.941Z</lastmod>
   </url>
   <url>
-    <loc>https://bretbosma.github.io/bosmab/index.html</loc>
-    <lastmod>2026-12-14T23:38:13.781Z</lastmod>
+    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERAOELUPA6.html</loc>
+    <lastmod>2026-12-29T22:17:21.928Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/UHDryFOSWEC.html</loc>
+    <lastmod>2026-12-29T22:17:21.937Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/HybridMooring2.html</loc>
+    <lastmod>2026-12-29T22:17:21.913Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/WECAUV5.html</loc>
+    <lastmod>2026-12-29T22:17:21.947Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC.html</loc>
+    <lastmod>2026-12-29T22:17:21.921Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERAOELUPA9.html</loc>
+    <lastmod>2026-12-29T22:17:21.931Z</lastmod>
   </url>
   <url>
     <loc>https://bretbosma.github.io/bosmab/blog.html</loc>
-    <lastmod>2026-12-14T23:38:13.721Z</lastmod>
+    <lastmod>2026-12-29T22:17:21.840Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/wecbench/index.html</loc>
+    <lastmod>2026-12-29T22:17:21.965Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/LUPA/index.html</loc>
+    <lastmod>2026-12-29T22:17:21.840Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/pubs.html</loc>
+    <lastmod>2026-12-29T22:17:21.963Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/NAVFACOSWECS.html</loc>
+    <lastmod>2026-12-29T22:17:21.919Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/WECAUV3.html</loc>
+    <lastmod>2026-12-29T22:17:21.945Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/WEC-Bench_mCDR.html</loc>
+    <lastmod>2026-12-29T22:17:21.945Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERMTULUPA5.html</loc>
+    <lastmod>2026-12-29T22:17:21.933Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC_WESRF2.html</loc>
+    <lastmod>2026-12-29T22:17:21.926Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC3.html</loc>
+    <lastmod>2026-12-29T22:17:21.924Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/WECAUV4.html</loc>
+    <lastmod>2026-12-29T22:17:21.946Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/HybridWind4.html</loc>
+    <lastmod>2026-12-29T22:17:21.915Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/mCDRLUPA8.html</loc>
+    <lastmod>2026-12-29T22:17:21.953Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/SubWEC2.html</loc>
+    <lastmod>2026-12-29T22:17:21.922Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/TEAMERScour.html</loc>
+    <lastmod>2026-12-29T22:17:21.935Z</lastmod>
+  </url>
+  <url>
+    <loc>https://bretbosma.github.io/bosmab/posts/HybridMooring.html</loc>
+    <lastmod>2026-12-29T22:17:21.911Z</lastmod>
   </url>
 </urlset>
