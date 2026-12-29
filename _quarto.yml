@@ -24,7 +24,7 @@ website:
         - text: "WEC-Bench"
           href: wecbench/index.qmd
         - text: "LUPA"
-          href: lupa.qmd
+          href: LUPA/index.qmd
         - text: "FOSWEC"
           href: foswec.qmd
       - href: blog.qmd
