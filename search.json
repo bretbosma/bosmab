@@ -130,7 +130,7 @@
     "href": "wecbench/index.html#project-wbcodesign",
     "title": "WEC-Bench",
     "section": "Project: WBCoDesign",
-    "text": "Project: WBCoDesign\n\nSetup 12/2026\n \nDUT Generator\n\nMotor M5 - Akribis ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75\nIntegrated encoder - Renishaw resolute absolute encoder BissC: RA26BBA115B30A\nDrive -A-M-C DPEANIU-040A400"
+    "text": "Project: WBCoDesign\n\nSetup 12/2026\n \nDUT Generator\n\nMotor M5 - Akribis ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75\nIntegrated encoder - Renishaw resolute absolute encoder BissC: RA26BBA115B30A\nDrive -A-M-C DPEANIU-040A400\n\n\n\n\n\n\n\n\n\n\n\n\nMotor Manufacture\nMotor Model\nMotor Serial\nMotor label:\n\n\n\n\nAkribis\nADR220-B175-RA-26B-Z75\nADR-15929\nM5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nResistance (Ω)\nInductance (mH)\nKt (Nm/A)\nMotor Constant (Nm/√W)\n\n\n\n\n5.783\n51.14\n8.0775\n2.74"
   },
   {
     "objectID": "blog.html",
