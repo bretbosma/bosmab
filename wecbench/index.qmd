@@ -49,3 +49,32 @@ Z75](https://www.akribis-sys.com/product-adr-b-series.html)
 [ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75](https://www.akribis-sys.com/product-adr-b-series.html)
 - **Integrated encoder** - Renishaw resolute absolute encoder BissC: [RA26BBA115B30A](https://www.renishaw.com/en/resolute-absolute-optical-encoder-downloads--37856)
 - **Drive** -A-M-C [DPEANIU-040A400](https://www.a-m-c.com/product/dpeaniu-040a400/)
+
+
+```{python}
+#| echo: false
+import pandas as pd
+from IPython.display import Markdown
+
+# Read the Excel file
+df1 = pd.read_excel("AkribisMotorCalibration.xlsx", sheet_name="M5web",skiprows=0,nrows=2)
+
+# Replace all NaN values with empty strings
+df1 = df1.fillna("")
+
+# Display as a clean Markdown table
+Markdown(df1.to_markdown(index=False))
+```
+
+```{python}
+#| echo: false
+
+# Read the Excel file
+df2 = pd.read_excel("AkribisMotorCalibration.xlsx", sheet_name="M5web",skiprows=3,nrows=2)
+
+# Replace all NaN values with empty strings
+df2 = df2.fillna("")
+
+# Display as a clean Markdown table
+Markdown(df2.to_markdown(index=False))
+```
