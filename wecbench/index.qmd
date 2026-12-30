@@ -38,18 +38,8 @@ Z75](https://www.akribis-sys.com/product-adr-b-series.html)
 
 
 ## Project: WBCoDesign
-### Setup 12/2026
-
-![](EtherCAT%20Network.png)
-![](Sensor%20Network.png)
-
-**DUT Generator**
-
-- **Motor M5** - Akribis 
-[ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75](https://www.akribis-sys.com/product-adr-b-series.html)
-- **Integrated encoder** - Renishaw resolute absolute encoder BissC: [RA26BBA115B30A](https://www.renishaw.com/en/resolute-absolute-optical-encoder-downloads--37856)
-- **Drive** -A-M-C [DPEANIU-040A400](https://www.a-m-c.com/product/dpeaniu-040a400/)
-
+### M5_current_speed1
+WEC-Bench cycle through currents and speeds
 
 ```{python}
 #| echo: false
@@ -78,3 +68,17 @@ df2 = df2.fillna("")
 # Display as a clean Markdown table
 Markdown(df2.to_markdown(index=False))
 ```
+
+
+### Setup 12/2026
+
+![](EtherCAT%20Network.png)
+![](Sensor%20Network.png)
+
+**DUT Generator**
+
+- **Motor M5** - Akribis 
+[ADR220-B175-S-K-NH-3.0-FB-RA-26B-P25-Z75](https://www.akribis-sys.com/product-adr-b-series.html)
+- **Integrated encoder** - Renishaw resolute absolute encoder BissC: [RA26BBA115B30A](https://www.renishaw.com/en/resolute-absolute-optical-encoder-downloads--37856)
+- **Drive** -A-M-C [DPEANIU-040A400](https://www.a-m-c.com/product/dpeaniu-040a400/)
+
